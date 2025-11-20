@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact — Hanisha</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="page-fade">
+      <nav class="navbar">
+        <a href="index.html" class="logo">Hanisha Senthilkumar</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+        </div>
+      </nav>
+
+      <main>
+        <section class="contact">
+          <h2>Contact Me</h2>
+          <div class="contact-container three-col">
+            <aside class="contact-left contact-info">
+              <h3>Get in touch</h3>
+              <p style="color:var(--muted);">I respond quickly to friendly messages — feel free to reach out about projects, collaborations, or opportunities.</p>
+            </aside>
+
+            <div class="contact-center">
+              <form class="contact-form" action="mailto:haniisenthil@gmail.com" method="post" enctype="text/plain" aria-label="Contact form">
+                <label class="sr-only" for="name">Your name</label>
+                <input id="name" type="text" name="name" placeholder="Your name" required>
+
+                <label class="sr-only" for="email">Your email</label>
+                <input id="email" type="email" name="email" placeholder="Your email" required>
+
+                <label class="sr-only" for="message">Your message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Your message" required></textarea>
+
+                <button type="submit" class="contact-btn">Send</button>
+              </form>
+            </div>
+
+            <aside class="contact-right contact-info">
+              <h3>Contact</h3>
+              <div class="contact-details">
+                <p><strong>Email:</strong> <a href="mailto:haniisenthil@gmail.com">haniisenthil@gmail.com</a></p>
+                <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/hanisha-senthilkumar-b4806b34b" target="_blank">linkedin.com/in/hanisha-senthilkumar</a></p>
+              </div>
+              <div class="social-icons lower-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
